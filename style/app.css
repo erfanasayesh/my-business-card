@@ -1,0 +1,171 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    width: 852px;
+    height: 512px;
+    background: linear-gradient(
+      135deg,
+      #111827 0%,
+      #0B1220 100%
+    );
+        display: block;
+    border: 2px solid;
+    border-radius: 34px;
+    margin-top: 50px;
+}
+
+.card__header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 40px 0px;
+    color: #FFF;
+}
+
+
+.dot{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #75C69C;
+    display: block;
+    margin-right: 4px;
+
+}
+
+.header__left-side{
+    width: 178px;
+    height: 34px;
+    background-color: #173B32;
+    color: #B9E4CC;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.card__body{
+    margin: 0 auto;
+}
+
+.card__body-profile{
+    width: 102px;
+    height: 102px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #EAD39A 0%,
+        #C49A4A 100%);
+    font-size: 60px;
+    color: #111827;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    margin: 0 auto;
+    margin-top: 32px;
+    
+}
+
+.profile__name{
+
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FFF;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.profile__badge{
+  
+    font-family: Georgia, serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 9px;
+    color: #D6B77A;
+}
+
+.profile__information{
+    color: #9CA3AF;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin-top: 9px;
+
+}
+
+.card__border{
+    width: 702px;
+    margin: 30px auto 0;
+    border: 1px solid #374151;
+
+}
+
+.card__footer{
+    text-align: center; 
+    width: 702px;
+    margin: 25px auto 0;
+}
+
+.detail__row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+    color: #D1D5DB;
+    font-size: 18px;
+}
